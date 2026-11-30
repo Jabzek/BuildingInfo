@@ -19,4 +19,18 @@ class RoomTest {
 
         assertEquals(35.5, room.getArea());
     }
+
+    @Test
+    void getHeatingPerCubeReturnsHeatingConsumptionPerCubicMeter() {
+        Room room = new Room(1101, "Server Room", 42.0, 126.0, 94.5, 210.0);
+
+        assertEquals(0.75, room.getHeatingPerCube());
+    }
+
+    @Test
+    void getHeatingPerCubeReturnsZeroWhenCubeIsZero() {
+        Room room = new Room(1101, "Server Room", 42.0, 0.0, 94.5, 210.0);
+
+        assertEquals(0.0, room.getHeatingPerCube());
+    }
 }

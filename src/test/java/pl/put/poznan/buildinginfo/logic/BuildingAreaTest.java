@@ -28,4 +28,24 @@ class BuildingAreaTest {
 
         assertEquals(0.0, building.getArea());
     }
+
+    @Test
+    void getHeatingPerCubeReturnsAverageFloorConsumptionPerCubicMeter() {
+        Room room1 = new Room(1, "Room 1", 10.0, 10.0, 5.0, 20.0);
+        Room room2 = new Room(2, "Room 2", 10.0, 20.0, 20.0, 20.0);
+        Floor firstFloor = new Floor(110, "First Floor", Arrays.asList(room1, room2));
+
+        Room room3 = new Room(3, "Room 3", 10.0, 10.0, 15.0, 20.0);
+        Floor secondFloor = new Floor(120, "Second Floor", Collections.singletonList(room3));
+        Building building = new Building(10, "Building", Arrays.asList(firstFloor, secondFloor));
+
+        assertEquals(1.125, building.getHeatingPerCube());
+    }
+
+    @Test
+    void getHeatingPerCubeReturnsZeroWhenBuildingHasNoFloors() {
+        Building building = new Building(10, "Empty", Collections.emptyList());
+
+        assertEquals(0.0, building.getHeatingPerCube());
+    }
 }

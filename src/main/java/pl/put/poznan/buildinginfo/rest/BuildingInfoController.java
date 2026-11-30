@@ -54,6 +54,17 @@ public class BuildingInfoController {
     }
 
     /**
+     * Zwraca zużycie energii na ogrzewanie w przeliczeniu na m³ dla pomieszczenia.
+     *
+     * @param roomId identyfikator pomieszczenia
+     * @return zużycie energii na m³; 0, gdy kubatura pomieszczenia nie jest dodatnia
+     */
+    @GetMapping({"/rooms/{roomId}/heating-per-cube", "/room/{roomId}/heating-per-cube"})
+    public double getRoomHeatingPerCube(@PathVariable int roomId) {
+        return findRoom(roomId).getHeatingPerCube();
+    }
+
+    /**
      * Zwraca powierzchnię pojedynczego pomieszczenia.
      * Alternatywna forma ścieżki dla zapytania /rooms/{roomId}/area.
      *
@@ -77,6 +88,24 @@ public class BuildingInfoController {
             for (Floor floor : building.getFloors()) {
                 if (floor.getId() == floorId) {
                     return floor.getArea();
+                }
+            }
+        }
+        throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono piętra");
+    }
+
+    /**
+     * Zwraca średnią wartość zużycia energii na m³ w pomieszczeniach piętra.
+     *
+     * @param floorId identyfikator piętra
+     * @return średnie zużycie energii na m³; 0 dla piętra bez pomieszczeń
+     */
+    @GetMapping({"/floors/{floorId}/heating-per-cube", "/floor/{floorId}/heating-per-cube"})
+    public double getFloorHeatingPerCube(@PathVariable int floorId) {
+        for (Building building : buildings) {
+            for (Floor floor : building.getFloors()) {
+                if (floor.getId() == floorId) {
+                    return floor.getHeatingPerCube();
                 }
             }
         }
@@ -108,6 +137,21 @@ public class BuildingInfoController {
                 .findFirst()
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
         return building.getArea();
+    }
+
+    /**
+     * Zwraca średnią wartość zużycia energii na m³ na piętrach budynku.
+     *
+     * @param buildingId identyfikator budynku
+     * @return średnie zużycie energii na m³; 0 dla budynku bez pięter
+     */
+    @GetMapping({"/buildings/{buildingId}/heating-per-cube", "/building/{buildingId}/heating-per-cube"})
+    public double getBuildingHeatingPerCube(@PathVariable int buildingId) {
+        Building building = buildings.stream()
+                .filter(item -> item.getId() == buildingId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
+        return building.getHeatingPerCube();
     }
 
     /**
@@ -152,6 +196,36 @@ public class BuildingInfoController {
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono pomieszczenia"));
 
         return room.getArea();
+    }
+
+    /**
+     * Zwraca zużycie energii na m³ dla pomieszczenia wskazanego przez hierarchię.
+     *
+     * @param buildingId identyfikator budynku
+     * @param floorId identyfikator piętra
+     * @param roomId identyfikator pomieszczenia
+     * @return zużycie energii na m³; 0, gdy kubatura pomieszczenia nie jest dodatnia
+     */
+    @GetMapping("/buildings/{buildingId}/floors/{floorId}/rooms/{roomId}/heating-per-cube")
+    public double getRoomHeatingPerCube(@PathVariable int buildingId,
+                                        @PathVariable int floorId,
+                                        @PathVariable int roomId) {
+        Building building = buildings.stream()
+                .filter(item -> item.getId() == buildingId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
+
+        Floor floor = building.getFloors().stream()
+                .filter(item -> item.getId() == floorId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono piętra"));
+
+        Room room = floor.getRooms().stream()
+                .filter(item -> item.getId() == roomId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono pomieszczenia"));
+
+        return room.getHeatingPerCube();
     }
 
     private Room findRoom(int roomId) {
