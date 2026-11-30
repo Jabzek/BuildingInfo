@@ -1,43 +1,102 @@
 package pl.put.poznan.buildinginfo.rest;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import pl.put.poznan.buildinginfo.logic.BuildingInfo;
 import pl.put.poznan.buildinginfo.logic.Building;
+import pl.put.poznan.buildinginfo.logic.BuildingInfo;
 import pl.put.poznan.buildinginfo.logic.Floor;
+import pl.put.poznan.buildinginfo.logic.LocationResult;
 import pl.put.poznan.buildinginfo.logic.Room;
 import java.io.IOException;
-import java.util.Arrays;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
+import java.util.Objects;
 import javax.annotation.PostConstruct;
 
 
 @RestController
 public class BuildingInfoController {
 
-    private static final Logger logger = LoggerFactory.getLogger(BuildingInfoController.class);
-    private final ObjectMapper objectMapper = new ObjectMapper();
+    private final ObjectMapper objectMapper;
+    private final BuildingInfo buildingInfo;
     private final List<Building> buildings = new ArrayList<>();
+
+    public BuildingInfoController(ObjectMapper objectMapper, BuildingInfo buildingInfo) {
+        this.objectMapper = objectMapper;
+        this.buildingInfo = buildingInfo;
+    }
 
     @PostConstruct
     public void loadBuildingData() {
-        try {
-            Building[] loadedBuildings = objectMapper.readValue(
-                    new ClassPathResource("data.json").getInputStream(),
-                    Building[].class
-            );
+        try (java.io.InputStream data = new ClassPathResource("data.json").getInputStream()) {
+            Building[] loadedBuildings = objectMapper.readValue(data, Building[].class);
             buildings.clear();
             if (loadedBuildings != null) {
                 buildings.addAll(Arrays.asList(loadedBuildings));
             }
         } catch (IOException exception) {
             throw new IllegalStateException("Nie można wczytać danych budynków z data.json", exception);
+        }
+    }
+
+    /**
+     * Deserializuje hierarchię budynków z JSON-a, wykonuje wskazaną miarę
+     * na każdym poziomie lokalizacji i zwraca wynik jako JSON.
+     *
+     * @param operation jedna z miar: area, cube, light-per-area, heating-per-cube
+     * @param input lista budynków wraz z piętrami i pomieszczeniami
+     * @return drzewo lokalizacji z wyliczoną wartością w polu value
+     */
+    @PostMapping(value = "/api/{operation}", consumes = MediaType.APPLICATION_JSON_VALUE,
+            produces = MediaType.APPLICATION_JSON_VALUE)
+    public List<LocationResult> calculate(@PathVariable String operation,
+                                          @RequestBody List<Building> input) {
+        validateBuildings(input);
+        BuildingInfo.Metric metric = BuildingInfo.Metric.fromPath(operation)
+                .orElseThrow(() -> new ResponseStatusException(
+                        HttpStatus.BAD_REQUEST,
+                        "Nieznana funkcja. Dostępne: area, cube, light-per-area, heating-per-cube"
+                ));
+        return buildingInfo.calculate(input, metric);
+    }
+
+    /**
+     * Deserializuje listę budynków z JSON-a i zwraca pomieszczenia,
+     * których zużycie ogrzewania na m³ przekracza wskazany limit.
+     *
+     * @param limit maksymalna wartość zużycia ogrzewania na m³
+     * @param input lista budynków wraz z piętrami i pomieszczeniami
+     * @return pomieszczenia przekraczające limit w formacie JSON
+     */
+    @PostMapping(value = "/api/heating-limit", consumes = MediaType.APPLICATION_JSON_VALUE,
+            produces = MediaType.APPLICATION_JSON_VALUE)
+    public List<Room> findRoomsExceedingHeatingLimit(@RequestParam double limit,
+                                                     @RequestBody List<Building> input) {
+        validateBuildings(input);
+        if (!Double.isFinite(limit)) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Limit musi być liczbą skończoną");
+        }
+        return buildingInfo.findRoomsExceedingHeatingLimit(input, limit);
+    }
+
+    private void validateBuildings(List<Building> input) {
+        if (input == null || input.stream().anyMatch(Objects::isNull)) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Wejście musi być listą budynków");
+        }
+        for (Building building : input) {
+            if (building.getFloors().stream().anyMatch(Objects::isNull)) {
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Budynek zawiera nieprawidłowe piętro");
+            }
+            for (Floor floor : building.getFloors()) {
+                if (floor.getRooms().stream().anyMatch(Objects::isNull)) {
+                    throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Piętro zawiera nieprawidłowe pomieszczenie");
+                }
+            }
         }
     }
 

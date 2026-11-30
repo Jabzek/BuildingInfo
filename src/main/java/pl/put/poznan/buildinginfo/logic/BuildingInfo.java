@@ -1,18 +1,76 @@
 package pl.put.poznan.buildinginfo.logic;
 
-/**
- * This is just an example to show that the logic should be outside the REST service.
- */
+import org.springframework.stereotype.Service;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
+import java.util.function.ToDoubleFunction;
+import java.util.stream.Collectors;
+
+@Service
 public class BuildingInfo {
 
-    private final String[] transforms;
-
-    public BuildingInfo(String[] transforms){
-        this.transforms = transforms;
+    public List<LocationResult> calculate(List<Building> buildings, Metric metric) {
+        List<LocationResult> results = new ArrayList<>();
+        for (Building building : buildings) {
+            results.add(toResult(building, metric));
+        }
+        return results;
     }
 
-    public String transform(String text){
-        // of course, normally it would do something based on the transforms
-        return text.toUpperCase();
+    public List<Room> findRoomsExceedingHeatingLimit(List<Building> buildings, double limit) {
+        HeatingLimitVisitor visitor = new HeatingLimitVisitor(limit);
+        for (Building building : buildings) {
+            building.accept(visitor);
+        }
+        return visitor.getExceedingRooms();
+    }
+
+    private LocationResult toResult(Building building, Metric metric) {
+        List<LocationResult> floors = building.getFloors().stream()
+                .map(floor -> toResult(floor, metric))
+                .collect(Collectors.toList());
+        return new LocationResult(building.getId(), building.getName(), metric.valueOf(building), floors);
+    }
+
+    private LocationResult toResult(Floor floor, Metric metric) {
+        List<LocationResult> rooms = floor.getRooms().stream()
+                .map(room -> new LocationResult(
+                        room.getId(),
+                        room.getName(),
+                        metric.valueOf(room),
+                        new ArrayList<>()
+                ))
+                .collect(Collectors.toList());
+        return new LocationResult(floor.getId(), floor.getName(), metric.valueOf(floor), rooms);
+    }
+
+    public enum Metric {
+        AREA("area", Location::getArea),
+        CUBE("cube", Location::getCube),
+        LIGHT_PER_AREA("light-per-area", Location::getLightPerArea),
+        HEATING_PER_CUBE("heating-per-cube", Location::getHeatingPerCube);
+
+        private final String path;
+        private final ToDoubleFunction<Location> calculation;
+
+        Metric(String path, ToDoubleFunction<Location> calculation) {
+            this.path = path;
+            this.calculation = calculation;
+        }
+
+        public double valueOf(Location location) {
+            return calculation.applyAsDouble(location);
+        }
+
+        public static Optional<Metric> fromPath(String path) {
+            for (Metric metric : values()) {
+                if (metric.path.equals(path)) {
+                    return Optional.of(metric);
+                }
+            }
+            return Optional.empty();
+        }
     }
 }
