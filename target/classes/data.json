@@ -1,0 +1,160 @@
+[
+  {
+    "id": 10,
+    "name": "Tech Hub",
+    "floors": [
+      {
+        "id": 110,
+        "name": "Basement",
+        "rooms": [
+          {
+            "id": 1101,
+            "name": "Server Room",
+            "area": 42.0,
+            "cube": 126.0,
+            "heating": 94.5,
+            "light": 210.0
+          },
+          {
+            "id": 1102,
+            "name": "Archive",
+            "area": 35.0,
+            "cube": 98.0,
+            "heating": 117.6,
+            "light": 105.0
+          }
+        ]
+      },
+      {
+        "id": 120,
+        "name": "Ground Floor",
+        "rooms": [
+          {
+            "id": 1201,
+            "name": "Open Space",
+            "area": 85.0,
+            "cube": 272.0,
+            "heating": 462.4,
+            "light": 595.0
+          },
+          {
+            "id": 1202,
+            "name": "Kitchenette",
+            "area": 18.0,
+            "cube": 54.0,
+            "heating": 113.4,
+            "light": 144.0
+          },
+          {
+            "id": 1203,
+            "name": "Security Desk",
+            "area": 14.0,
+            "cube": 42.0,
+            "heating": 75.6,
+            "light": 98.0
+          }
+        ]
+      },
+      {
+        "id": 130,
+        "name": "Top Floor",
+        "rooms": [
+          {
+            "id": 1301,
+            "name": "Boardroom",
+            "area": 64.0,
+            "cube": 224.0,
+            "heating": 492.8,
+            "light": 512.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Innovation Lab",
+    "floors": [
+      {
+        "id": 210,
+        "name": "Level 1",
+        "rooms": [
+          {
+            "id": 2101,
+            "name": "Electronics Lab",
+            "area": 48.0,
+            "cube": 168.0,
+            "heating": 302.4,
+            "light": 480.0
+          },
+          {
+            "id": 2102,
+            "name": "Workshop",
+            "area": 72.0,
+            "cube": 288.0,
+            "heating": 748.8,
+            "light": 648.0
+          }
+        ]
+      },
+      {
+        "id": 220,
+        "name": "Level 2",
+        "rooms": [
+          {
+            "id": 2201,
+            "name": "Design Studio",
+            "area": 54.0,
+            "cube": 162.0,
+            "heating": 259.2,
+            "light": 432.0
+          },
+          {
+            "id": 2202,
+            "name": "Quiet Zone",
+            "area": 22.0,
+            "cube": 66.0,
+            "heating": 92.4,
+            "light": 110.0
+          },
+          {
+            "id": 2203,
+            "name": "Break Room",
+            "area": 26.0,
+            "cube": 78.0,
+            "heating": 148.2,
+            "light": 156.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Logistics Pavilion",
+    "floors": [
+      {
+        "id": 310,
+        "name": "Main Hall",
+        "rooms": [
+          {
+            "id": 3101,
+            "name": "Storage Bay",
+            "area": 120.0,
+            "cube": 480.0,
+            "heating": 1344.0,
+            "light": 480.0
+          },
+          {
+            "id": 3102,
+            "name": "Dispatch Office",
+            "area": 20.0,
+            "cube": 60.0,
+            "heating": 150.0,
+            "light": 160.0
+          }
+        ]
+      }
+    ]
+  }
+]
