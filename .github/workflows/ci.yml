@@ -27,5 +27,7 @@ jobs:
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with: 
-          name: building-info-jar
-          path: target/*.jar
+          name: building-info-artifacts
+          path: | 
+            target/*.jar
+            target/site/apidocs/
