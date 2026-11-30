@@ -1,0 +1,31 @@
+name: Building Info CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: Set up JDK 11
+        uses: actions/setup-java@v4
+        with:
+          java-version: '11'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: Build and test with Maven
+        run: mvn -B clean package --file pom.xml
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with: 
+          name: building-info-jar
+          path: target/*.jar
