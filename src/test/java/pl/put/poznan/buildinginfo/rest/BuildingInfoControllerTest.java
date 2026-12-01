@@ -96,6 +96,43 @@ class BuildingInfoControllerTest {
     }
 
     @Test
+    void postHeatingLimitReturnsEmptyListWhenNoRoomExceedsLimit() throws Exception {
+        String requestJson = "{\"limit\":1.0,\"buildings\":" + MULTI_ROOM_BUILDING_JSON + "}";
+
+        mockMvc.perform(post("/api/heating-limit")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(requestJson))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(0));
+    }
+
+    @Test
+    void postHeatingLimitReturnsPartialRoomsAboveLimit() throws Exception {
+        String requestJson = "{\"limit\":0.4,\"buildings\":" + MULTI_ROOM_BUILDING_JSON + "}";
+
+        mockMvc.perform(post("/api/heating-limit")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(requestJson))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(2))
+                .andExpect(jsonPath("$[0].id").value(101))
+                .andExpect(jsonPath("$[0].heatingPerCube").value(0.75))
+                .andExpect(jsonPath("$[1].id").value(102))
+                .andExpect(jsonPath("$[1].heatingPerCube").value(0.5));
+    }
+
+    @Test
+    void postHeatingLimitReturnsAllRoomsWhenThresholdIsLow() throws Exception {
+        String requestJson = "{\"limit\":0.1,\"buildings\":" + MULTI_ROOM_BUILDING_JSON + "}";
+
+        mockMvc.perform(post("/api/heating-limit")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(requestJson))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(3));
+    }
+
+    @Test
     void postRejectsUnknownMetric() throws Exception {
         mockMvc.perform(post("/api/not-a-metric")
                         .contentType(MediaType.APPLICATION_JSON)
