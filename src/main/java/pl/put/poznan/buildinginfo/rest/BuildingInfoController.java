@@ -113,6 +113,18 @@ public class BuildingInfoController {
     }
 
     /**
+     * Zwraca kubaturę pomieszczenia o podanym identyfikatorze.
+     * Pomieszczenie jest wyszukiwane we wszystkich piętrach i budynkach.
+     *
+     * @param roomId identyfikator pomieszczenia
+     * @return kubatura pomieszczenia w metrach sześciennych
+     */
+    @GetMapping({"/rooms/{roomId}/cube", "/room/{roomId}/cube"})
+    public double getRoomCube(@PathVariable int roomId) {
+        return findRoom(roomId).getCube();
+    }
+
+    /**
      * Zwraca zużycie energii na ogrzewanie w przeliczeniu na m³ dla pomieszczenia.
      *
      * @param roomId identyfikator pomieszczenia
@@ -147,6 +159,24 @@ public class BuildingInfoController {
             for (Floor floor : building.getFloors()) {
                 if (floor.getId() == floorId) {
                     return floor.getArea();
+                }
+            }
+        }
+        throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono piętra");
+    }
+
+    /**
+     * Zwraca łączną kubaturę piętra jako sumę kubatur jego pomieszczeń.
+     *
+     * @param floorId identyfikator piętra
+     * @return łączna kubatura piętra w metrach sześciennych
+     */
+    @GetMapping({"/floors/{floorId}/cube", "/floor/{floorId}/cube"})
+    public double getFloorCube(@PathVariable int floorId) {
+        for (Building building : buildings) {
+            for (Floor floor : building.getFloors()) {
+                if (floor.getId() == floorId) {
+                    return floor.getCube();
                 }
             }
         }
@@ -196,6 +226,21 @@ public class BuildingInfoController {
                 .findFirst()
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
         return building.getArea();
+    }
+
+    /**
+     * Zwraca łączną kubaturę budynku jako sumę kubatur jego pięter.
+     *
+     * @param buildingId identyfikator budynku
+     * @return łączna kubatura budynku w metrach sześciennych
+     */
+    @GetMapping({"/buildings/{buildingId}/cube", "/building/{buildingId}/cube"})
+    public double getBuildingCube(@PathVariable int buildingId) {
+        Building building = buildings.stream()
+                .filter(item -> item.getId() == buildingId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
+        return building.getCube();
     }
 
     /**
@@ -255,6 +300,37 @@ public class BuildingInfoController {
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono pomieszczenia"));
 
         return room.getArea();
+    }
+
+    /**
+     * Zwraca kubaturę pomieszczenia wskazanego przez identyfikatory budynku,
+     * piętra i pomieszczenia.
+     *
+     * @param buildingId identyfikator budynku
+     * @param floorId identyfikator piętra
+     * @param roomId identyfikator pomieszczenia
+     * @return kubatura pomieszczenia w metrach sześciennych
+     */
+    @GetMapping("/buildings/{buildingId}/floors/{floorId}/rooms/{roomId}/cube")
+    public double getRoomCube(@PathVariable int buildingId,
+                              @PathVariable int floorId,
+                              @PathVariable int roomId) {
+        Building building = buildings.stream()
+                .filter(item -> item.getId() == buildingId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
+
+        Floor floor = building.getFloors().stream()
+                .filter(item -> item.getId() == floorId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono piętra"));
+
+        Room room = floor.getRooms().stream()
+                .filter(item -> item.getId() == roomId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono pomieszczenia"));
+
+        return room.getCube();
     }
 
     /**

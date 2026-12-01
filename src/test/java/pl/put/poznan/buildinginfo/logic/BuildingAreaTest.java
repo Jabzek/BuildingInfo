@@ -30,6 +30,27 @@ class BuildingAreaTest {
     }
 
     @Test
+    void getCubeReturnsSumOfFloorCubes() {
+        Room firstRoom = new Room(1, "First", 42.0, 126.0, 94.5, 210.0);
+        Room secondRoom = new Room(2, "Second", 35.0, 98.0, 117.6, 105.0);
+        Floor firstFloor = new Floor(110, "Basement", Arrays.asList(firstRoom, secondRoom));
+
+        Room thirdRoom = new Room(3, "Third", 85.0, 272.0, 462.4, 595.0);
+        Floor secondFloor = new Floor(120, "Ground Floor", Collections.singletonList(thirdRoom));
+
+        Building building = new Building(10, "Tech Hub", Arrays.asList(firstFloor, secondFloor));
+
+        assertEquals(496.0, building.getCube());
+    }
+
+    @Test
+    void getCubeReturnsZeroWhenBuildingHasNoFloors() {
+        Building building = new Building(10, "Empty", Collections.emptyList());
+
+        assertEquals(0.0, building.getCube());
+    }
+
+    @Test
     void getHeatingPerCubeReturnsAverageFloorConsumptionPerCubicMeter() {
         Room room1 = new Room(1, "Room 1", 10.0, 10.0, 5.0, 20.0);
         Room room2 = new Room(2, "Room 2", 10.0, 20.0, 20.0, 20.0);

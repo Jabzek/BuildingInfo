@@ -10,6 +10,7 @@ import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import pl.put.poznan.buildinginfo.app.BuildingInfoApplication;
 
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
@@ -22,6 +23,12 @@ class BuildingInfoControllerTest {
     private static final String BUILDING_JSON = "[{\"id\":1,\"name\":\"Building\",\"floors\":["
             + "{\"id\":10,\"name\":\"Floor\",\"rooms\":["
             + "{\"id\":101,\"name\":\"Room\",\"area\":10,\"cube\":20,\"heating\":15,\"light\":30}]}]}]";
+    private static final String MULTI_ROOM_BUILDING_JSON = "[{\"id\":1,\"name\":\"Building\",\"floors\":["
+            + "{\"id\":10,\"name\":\"Floor\",\"rooms\":["
+            + "{\"id\":101,\"name\":\"First\",\"area\":10,\"cube\":20,\"heating\":15,\"light\":30},"
+            + "{\"id\":102,\"name\":\"Second\",\"area\":10,\"cube\":30,\"heating\":15,\"light\":30}]},"
+            + "{\"id\":20,\"name\":\"Upper Floor\",\"rooms\":["
+            + "{\"id\":201,\"name\":\"Third\",\"area\":10,\"cube\":40,\"heating\":15,\"light\":30}]}]}]";
 
     @Autowired
     private MockMvc mockMvc;
@@ -41,6 +48,39 @@ class BuildingInfoControllerTest {
                 .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
                 .andExpect(jsonPath("$[0].value").value(expectedValue))
                 .andExpect(jsonPath("$[0].children[0].children[0].value").value(expectedValue));
+    }
+
+    @Test
+    void postCubeReturnsRoomValuesAndAggregatedFloorAndBuildingCubes() throws Exception {
+        mockMvc.perform(post("/api/cube")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(MULTI_ROOM_BUILDING_JSON))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].value").value(90.0))
+                .andExpect(jsonPath("$[0].children[0].value").value(50.0))
+                .andExpect(jsonPath("$[0].children[0].children[0].value").value(20.0))
+                .andExpect(jsonPath("$[0].children[0].children[1].value").value(30.0))
+                .andExpect(jsonPath("$[0].children[1].value").value(40.0));
+    }
+
+    @Test
+    void getCubeReturnsRoomFloorAndBuildingCubes() throws Exception {
+        mockMvc.perform(get("/rooms/{roomId}/cube", 1101))
+                .andExpect(status().isOk())
+                .andExpect(content().string("126.0"));
+
+        mockMvc.perform(get("/floors/{floorId}/cube", 110))
+                .andExpect(status().isOk())
+                .andExpect(content().string("224.0"));
+
+        mockMvc.perform(get("/buildings/{buildingId}/cube", 10))
+                .andExpect(status().isOk())
+                .andExpect(content().string("816.0"));
+
+        mockMvc.perform(get(
+                        "/buildings/{buildingId}/floors/{floorId}/rooms/{roomId}/cube", 10, 110, 1102))
+                .andExpect(status().isOk())
+                .andExpect(content().string("98.0"));
     }
 
     @Test
