@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
+import java.util.stream.Collectors;
 
 import javax.annotation.PostConstruct;
 
@@ -25,7 +26,6 @@ import pl.put.poznan.buildinginfo.logic.BuildingInfo;
 import pl.put.poznan.buildinginfo.logic.Floor;
 import pl.put.poznan.buildinginfo.logic.LocationResult;
 import pl.put.poznan.buildinginfo.logic.Room;
-
 
 @RestController
 public class BuildingInfoController {
@@ -75,14 +75,14 @@ public class BuildingInfoController {
 
     /**
      * Deserializuje żądanie zawierające wartość graniczną oraz listę budynków z JSON-a
-     * i zwraca pomieszczenia, których zużycie ogrzewania na m³ przekracza wskazany limit.
+     * i zwraca obiekty reprezentujące pomieszczenia przekraczające wskazany limit ogrzewania na m³.
      *
      * @param request obiekt wejściowy z wartością graniczną (limit) oraz listą budynków
-     * @return pomieszczenia przekraczające limit w formacie JSON
+     * @return lista obiektów reprezentujących pomieszczenia przekraczające limit w formacie JSON
      */
     @PostMapping(value = "/api/heating-limit", consumes = MediaType.APPLICATION_JSON_VALUE,
             produces = MediaType.APPLICATION_JSON_VALUE)
-    public List<Room> findRoomsExceedingHeatingLimit(@RequestBody HeatingLimitRequest request) {
+    public List<ExceedingRoomResponse> findRoomsExceedingHeatingLimit(@RequestBody HeatingLimitRequest request) {
         if (request == null) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Brak danych wejściowych");
         }
@@ -90,7 +90,10 @@ public class BuildingInfoController {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Limit musi być liczbą skończoną");
         }
         validateBuildings(request.getBuildings());
-        return buildingInfo.findRoomsExceedingHeatingLimit(request.getBuildings(), request.getLimit());
+        return buildingInfo.findRoomsExceedingHeatingLimit(request.getBuildings(), request.getLimit())
+                .stream()
+                .map(ExceedingRoomResponse::fromRoom)
+                .collect(Collectors.toList());
     }
 
     private void validateBuildings(List<Building> input) {
