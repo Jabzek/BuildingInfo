@@ -1,20 +1,20 @@
 package pl.put.poznan.buildinginfo.rest;
 
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
-import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
-import pl.put.poznan.buildinginfo.app.BuildingInfoApplication;
-
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+import pl.put.poznan.buildinginfo.app.BuildingInfoApplication;
 
 @SpringBootTest(classes = BuildingInfoApplication.class)
 @AutoConfigureMockMvc
@@ -85,10 +85,11 @@ class BuildingInfoControllerTest {
 
     @Test
     void postHeatingLimitReturnsRoomsAboveLimit() throws Exception {
+        String requestJson = "{\"limit\":0.5,\"buildings\":" + BUILDING_JSON + "}";
+
         mockMvc.perform(post("/api/heating-limit")
-                        .queryParam("limit", "0.5")
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(BUILDING_JSON))
+                        .content(requestJson))
                 .andExpect(status().isOk())
                 .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
                 .andExpect(jsonPath("$[0].id").value(101));

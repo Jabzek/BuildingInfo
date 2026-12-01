@@ -1,22 +1,30 @@
 package pl.put.poznan.buildinginfo.rest;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
-import org.springframework.core.io.ClassPathResource;
-import org.springframework.http.HttpStatus;
-import org.springframework.http.MediaType;
-import org.springframework.web.bind.annotation.*;
-import org.springframework.web.server.ResponseStatusException;
-import pl.put.poznan.buildinginfo.logic.Building;
-import pl.put.poznan.buildinginfo.logic.BuildingInfo;
-import pl.put.poznan.buildinginfo.logic.Floor;
-import pl.put.poznan.buildinginfo.logic.LocationResult;
-import pl.put.poznan.buildinginfo.logic.Room;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
+
 import javax.annotation.PostConstruct;
+
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.server.ResponseStatusException;
+
+import com.fasterxml.jackson.databind.ObjectMapper;
+
+import pl.put.poznan.buildinginfo.logic.Building;
+import pl.put.poznan.buildinginfo.logic.BuildingInfo;
+import pl.put.poznan.buildinginfo.logic.Floor;
+import pl.put.poznan.buildinginfo.logic.LocationResult;
+import pl.put.poznan.buildinginfo.logic.Room;
 
 
 @RestController
@@ -66,22 +74,23 @@ public class BuildingInfoController {
     }
 
     /**
-     * Deserializuje listę budynków z JSON-a i zwraca pomieszczenia,
-     * których zużycie ogrzewania na m³ przekracza wskazany limit.
+     * Deserializuje żądanie zawierające wartość graniczną oraz listę budynków z JSON-a
+     * i zwraca pomieszczenia, których zużycie ogrzewania na m³ przekracza wskazany limit.
      *
-     * @param limit maksymalna wartość zużycia ogrzewania na m³
-     * @param input lista budynków wraz z piętrami i pomieszczeniami
+     * @param request obiekt wejściowy z wartością graniczną (limit) oraz listą budynków
      * @return pomieszczenia przekraczające limit w formacie JSON
      */
     @PostMapping(value = "/api/heating-limit", consumes = MediaType.APPLICATION_JSON_VALUE,
             produces = MediaType.APPLICATION_JSON_VALUE)
-    public List<Room> findRoomsExceedingHeatingLimit(@RequestParam double limit,
-                                                     @RequestBody List<Building> input) {
-        validateBuildings(input);
-        if (!Double.isFinite(limit)) {
+    public List<Room> findRoomsExceedingHeatingLimit(@RequestBody HeatingLimitRequest request) {
+        if (request == null) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Brak danych wejściowych");
+        }
+        if (request.getLimit() == null || !Double.isFinite(request.getLimit())) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Limit musi być liczbą skończoną");
         }
-        return buildingInfo.findRoomsExceedingHeatingLimit(input, limit);
+        validateBuildings(request.getBuildings());
+        return buildingInfo.findRoomsExceedingHeatingLimit(request.getBuildings(), request.getLimit());
     }
 
     private void validateBuildings(List<Building> input) {
