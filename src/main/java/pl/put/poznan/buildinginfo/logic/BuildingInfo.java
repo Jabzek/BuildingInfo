@@ -1,12 +1,12 @@
 package pl.put.poznan.buildinginfo.logic;
 
-import org.springframework.stereotype.Service;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.function.ToDoubleFunction;
 import java.util.stream.Collectors;
+
+import org.springframework.stereotype.Service;
 
 @Service
 public class BuildingInfo {
@@ -20,9 +20,14 @@ public class BuildingInfo {
     }
 
     public List<Room> findRoomsExceedingHeatingLimit(List<Building> buildings, double limit) {
+        if (buildings == null) {
+            throw new IllegalArgumentException("Lista budynków nie może być pusta (null)");
+        }
         HeatingLimitVisitor visitor = new HeatingLimitVisitor(limit);
         for (Building building : buildings) {
-            building.accept(visitor);
+            if (building != null) {
+                building.accept(visitor);
+            }
         }
         return visitor.getExceedingRooms();
     }
