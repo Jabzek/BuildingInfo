@@ -6,14 +6,21 @@ import java.util.Optional;
 import java.util.function.ToDoubleFunction;
 import java.util.stream.Collectors;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
 @Service
 public class BuildingInfo {
 
+    private static final Logger logger = LoggerFactory.getLogger(BuildingInfo.class);
+
     public List<LocationResult> calculate(List<Building> buildings, Metric metric) {
+        logger.info("Rozpoczęto obliczanie miary {} dla {} budynków", metric, buildings.size());
         List<LocationResult> results = new ArrayList<>();
         for (Building building : buildings) {
+            logger.debug("Obliczanie miary {} dla budynku id={}, name='{}'",
+                    metric, building.getId(), building.getName());
             results.add(toResult(building, metric));
         }
         return results;
@@ -23,13 +30,18 @@ public class BuildingInfo {
         if (buildings == null) {
             throw new IllegalArgumentException("Lista budynków nie może być pusta (null)");
         }
+        logger.info("Rozpoczęto przeszukiwanie {} budynków pod kątem przekroczenia limitu ogrzewania: {}",
+                buildings.size(), limit);
         HeatingLimitVisitor visitor = new HeatingLimitVisitor(limit);
         for (Building building : buildings) {
             if (building != null) {
                 building.accept(visitor);
             }
         }
-        return visitor.getExceedingRooms();
+        List<Room> exceedingRooms = visitor.getExceedingRooms();
+        logger.info("Zakończono przeszukiwanie: znaleziono {} pomieszczeń przekraczających limit {}",
+                exceedingRooms.size(), limit);
+        return exceedingRooms;
     }
 
     private LocationResult toResult(Building building, Metric metric) {

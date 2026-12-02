@@ -9,6 +9,8 @@ import java.util.stream.Collectors;
 
 import javax.annotation.PostConstruct;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -30,6 +32,7 @@ import pl.put.poznan.buildinginfo.logic.Room;
 @RestController
 public class BuildingInfoController {
 
+    private static final Logger logger = LoggerFactory.getLogger(BuildingInfoController.class);
     private final ObjectMapper objectMapper;
     private final BuildingInfo buildingInfo;
     private final List<Building> buildings = new ArrayList<>();
@@ -41,12 +44,14 @@ public class BuildingInfoController {
 
     @PostConstruct
     public void loadBuildingData() {
+        logger.info("Wczytywanie danych budynków z pliku data.json");
         try (java.io.InputStream data = new ClassPathResource("data.json").getInputStream()) {
             Building[] loadedBuildings = objectMapper.readValue(data, Building[].class);
             buildings.clear();
             if (loadedBuildings != null) {
                 buildings.addAll(Arrays.asList(loadedBuildings));
             }
+            logger.debug("Wczytano {} budynków z data.json", buildings.size());
         } catch (IOException exception) {
             throw new IllegalStateException("Nie można wczytać danych budynków z data.json", exception);
         }
@@ -64,12 +69,14 @@ public class BuildingInfoController {
             produces = MediaType.APPLICATION_JSON_VALUE)
     public List<LocationResult> calculate(@PathVariable String operation,
                                           @RequestBody List<Building> input) {
+        logger.info("Otrzymano żądanie POST /api/{}", operation);
         validateBuildings(input);
         BuildingInfo.Metric metric = BuildingInfo.Metric.fromPath(operation)
                 .orElseThrow(() -> new ResponseStatusException(
                         HttpStatus.BAD_REQUEST,
                         "Nieznana funkcja. Dostępne: area, cube, light-per-area, heating-per-cube"
                 ));
+        logger.debug("Przetwarzanie operacji '{}' dla {} budynków", operation, input.size());
         return buildingInfo.calculate(input, metric);
     }
 
@@ -83,6 +90,7 @@ public class BuildingInfoController {
     @PostMapping(value = "/api/heating-limit", consumes = MediaType.APPLICATION_JSON_VALUE,
             produces = MediaType.APPLICATION_JSON_VALUE)
     public List<ExceedingRoomResponse> findRoomsExceedingHeatingLimit(@RequestBody HeatingLimitRequest request) {
+        logger.info("Otrzymano żądanie POST /api/heating-limit");
         if (request == null) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Brak danych wejściowych");
         }
@@ -90,10 +98,15 @@ public class BuildingInfoController {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Limit musi być liczbą skończoną");
         }
         validateBuildings(request.getBuildings());
-        return buildingInfo.findRoomsExceedingHeatingLimit(request.getBuildings(), request.getLimit())
+        logger.debug("Wyszukiwanie pomieszczeń przekraczających limit ogrzewania: {} (liczba budynków: {})",
+                request.getLimit(), request.getBuildings().size());
+        List<ExceedingRoomResponse> result = buildingInfo
+                .findRoomsExceedingHeatingLimit(request.getBuildings(), request.getLimit())
                 .stream()
                 .map(ExceedingRoomResponse::fromRoom)
                 .collect(Collectors.toList());
+        logger.info("Zwracanie {} pomieszczeń przekraczających limit {}", result.size(), request.getLimit());
+        return result;
     }
 
     private void validateBuildings(List<Building> input) {
