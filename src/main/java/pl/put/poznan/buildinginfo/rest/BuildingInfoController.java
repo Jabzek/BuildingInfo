@@ -161,6 +161,17 @@ public class BuildingInfoController {
     }
 
     /**
+     * Zwraca moc oświetlenia w przeliczeniu na m² dla pomieszczenia.
+     *
+     * @param roomId identyfikator pomieszczenia
+     * @return moc oświetlenia na m²; 0, gdy powierzchnia pomieszczenia nie jest dodatnia
+     */
+    @GetMapping({"/rooms/{roomId}/light-per-area", "/room/{roomId}/light-per-area"})
+    public double getRoomLightPerArea(@PathVariable int roomId) {
+        return findRoom(roomId).getLightPerArea();
+    }
+
+    /**
      * Zwraca powierzchnię pojedynczego pomieszczenia.
      * Alternatywna forma ścieżki dla zapytania /rooms/{roomId}/area.
      *
@@ -227,6 +238,24 @@ public class BuildingInfoController {
     }
 
     /**
+     * Zwraca średnią moc oświetlenia na m² w pomieszczeniach piętra.
+     *
+     * @param floorId identyfikator piętra
+     * @return średnia moc oświetlenia na m²; 0 dla piętra bez pomieszczeń
+     */
+    @GetMapping({"/floors/{floorId}/light-per-area", "/floor/{floorId}/light-per-area"})
+    public double getFloorLightPerArea(@PathVariable int floorId) {
+        for (Building building : buildings) {
+            for (Floor floor : building.getFloors()) {
+                if (floor.getId() == floorId) {
+                    return floor.getLightPerArea();
+                }
+            }
+        }
+        throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono piętra");
+    }
+
+    /**
      * Zwraca łączną powierzchnię pojedynczego piętra.
      * Alternatywna forma ścieżki dla zapytania /floors/{floorId}/area.
      *
@@ -281,6 +310,21 @@ public class BuildingInfoController {
                 .findFirst()
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
         return building.getHeatingPerCube();
+    }
+
+    /**
+     * Zwraca średnią moc oświetlenia na m² na piętrach budynku.
+     *
+     * @param buildingId identyfikator budynku
+     * @return średnia moc oświetlenia na m²; 0 dla budynku bez pięter
+     */
+    @GetMapping({"/buildings/{buildingId}/light-per-area", "/building/{buildingId}/light-per-area"})
+    public double getBuildingLightPerArea(@PathVariable int buildingId) {
+        Building building = buildings.stream()
+                .filter(item -> item.getId() == buildingId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
+        return building.getLightPerArea();
     }
 
     /**
@@ -386,6 +430,36 @@ public class BuildingInfoController {
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono pomieszczenia"));
 
         return room.getHeatingPerCube();
+    }
+
+    /**
+     * Zwraca moc oświetlenia na m² dla pomieszczenia wskazanego przez hierarchię.
+     *
+     * @param buildingId identyfikator budynku
+     * @param floorId identyfikator piętra
+     * @param roomId identyfikator pomieszczenia
+     * @return moc oświetlenia na m²; 0, gdy powierzchnia pomieszczenia nie jest dodatnia
+     */
+    @GetMapping("/buildings/{buildingId}/floors/{floorId}/rooms/{roomId}/light-per-area")
+    public double getRoomLightPerArea(@PathVariable int buildingId,
+                                      @PathVariable int floorId,
+                                      @PathVariable int roomId) {
+        Building building = buildings.stream()
+                .filter(item -> item.getId() == buildingId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono budynku"));
+
+        Floor floor = building.getFloors().stream()
+                .filter(item -> item.getId() == floorId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono piętra"));
+
+        Room room = floor.getRooms().stream()
+                .filter(item -> item.getId() == roomId)
+                .findFirst()
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Nie znaleziono pomieszczenia"));
+
+        return room.getLightPerArea();
     }
 
     private Room findRoom(int roomId) {

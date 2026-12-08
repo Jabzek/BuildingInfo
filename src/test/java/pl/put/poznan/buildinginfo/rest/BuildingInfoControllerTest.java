@@ -84,6 +84,47 @@ class BuildingInfoControllerTest {
     }
 
     @Test
+    void postLightPerAreaReturnsRoomValuesAndAveragedFloorAndBuildingLightPerArea() throws Exception {
+        String json = "[{\"id\":1,\"name\":\"Building\",\"floors\":["
+                + "{\"id\":10,\"name\":\"Floor 1\",\"rooms\":["
+                + "{\"id\":101,\"name\":\"Room 1\",\"area\":10,\"cube\":30,\"heating\":15,\"light\":50},"
+                + "{\"id\":102,\"name\":\"Room 2\",\"area\":20,\"cube\":60,\"heating\":30,\"light\":60}]},"
+                + "{\"id\":20,\"name\":\"Floor 2\",\"rooms\":["
+                + "{\"id\":201,\"name\":\"Room 3\",\"area\":0,\"cube\":30,\"heating\":15,\"light\":80}]}]}]";
+
+        mockMvc.perform(post("/api/light-per-area")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(json))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].value").value(2.0))
+                .andExpect(jsonPath("$[0].children[0].value").value(4.0))
+                .andExpect(jsonPath("$[0].children[0].children[0].value").value(5.0))
+                .andExpect(jsonPath("$[0].children[0].children[1].value").value(3.0))
+                .andExpect(jsonPath("$[0].children[1].value").value(0.0))
+                .andExpect(jsonPath("$[0].children[1].children[0].value").value(0.0));
+    }
+
+    @Test
+    void getLightPerAreaReturnsRoomFloorAndBuildingValues() throws Exception {
+        mockMvc.perform(get("/rooms/{roomId}/light-per-area", 1101))
+                .andExpect(status().isOk())
+                .andExpect(content().string("5.0"));
+
+        mockMvc.perform(get("/floors/{floorId}/light-per-area", 110))
+                .andExpect(status().isOk())
+                .andExpect(content().string("4.0"));
+
+        mockMvc.perform(get("/buildings/{buildingId}/light-per-area", 30))
+                .andExpect(status().isOk())
+                .andExpect(content().string("6.0"));
+
+        mockMvc.perform(get(
+                        "/buildings/{buildingId}/floors/{floorId}/rooms/{roomId}/light-per-area", 10, 110, 1102))
+                .andExpect(status().isOk())
+                .andExpect(content().string("3.0"));
+    }
+
+    @Test
     void postHeatingLimitReturnsRoomsAboveLimit() throws Exception {
         String requestJson = "{\"limit\":0.5,\"buildings\":" + BUILDING_JSON + "}";
 

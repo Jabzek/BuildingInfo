@@ -48,4 +48,25 @@ class RoomTest {
 
         assertEquals(0.0, room.getHeatingPerCube());
     }
+
+    @Test
+    void getLightPerAreaReturnsLightPowerPerSquareMeter() {
+        Room room = new Room(1101, "Server Room", 42.0, 126.0, 94.5, 210.0);
+
+        assertEquals(5.0, room.getLightPerArea());
+    }
+
+    @Test
+    void getLightPerAreaReturnsZeroWhenAreaIsZero() {
+        Room room = new Room(1101, "Server Room", 0.0, 126.0, 94.5, 210.0);
+
+        assertEquals(0.0, room.getLightPerArea());
+    }
+
+    @Test
+    void getLightPerAreaReturnsZeroWhenAreaIsNegative() {
+        Room room = new Room(1101, "Server Room", -10.0, 126.0, 94.5, 210.0);
+
+        assertEquals(0.0, room.getLightPerArea());
+    }
 }

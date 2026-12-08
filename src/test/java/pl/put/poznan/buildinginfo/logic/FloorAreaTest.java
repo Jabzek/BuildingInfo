@@ -55,4 +55,29 @@ class FloorAreaTest {
 
         assertEquals(0.0, floor.getHeatingPerCube());
     }
+
+    @Test
+    void getLightPerAreaReturnsAverageRoomLightPowerPerSquareMeter() {
+        Room first = new Room(1, "First", 10.0, 30.0, 15.0, 50.0);
+        Room second = new Room(2, "Second", 20.0, 60.0, 30.0, 60.0);
+        Floor floor = new Floor(110, "Floor", Arrays.asList(first, second));
+
+        assertEquals(4.0, floor.getLightPerArea());
+    }
+
+    @Test
+    void getLightPerAreaReturnsZeroWhenFloorHasNoRooms() {
+        Floor floor = new Floor(110, "Empty", Collections.emptyList());
+
+        assertEquals(0.0, floor.getLightPerArea());
+    }
+
+    @Test
+    void getLightPerAreaHandlesRoomWithZeroArea() {
+        Room first = new Room(1, "First", 10.0, 30.0, 15.0, 40.0);
+        Room second = new Room(2, "Zero Area", 0.0, 0.0, 0.0, 100.0);
+        Floor floor = new Floor(110, "Floor", Arrays.asList(first, second));
+
+        assertEquals(2.0, floor.getLightPerArea());
+    }
 }
