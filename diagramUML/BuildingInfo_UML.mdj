@@ -1,0 +1,4014 @@
+{
+	"_type": "Project",
+	"_id": "AAAAAAFF+h6SjaM2Hec=",
+	"name": "BuildingInfo",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "AAAAAAFF+qBWK6M3Z8Y=",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "BuildingInfo",
+			"ownedElements": [
+				{
+					"_type": "UMLClassDiagram",
+					"_id": "AAAAAAFF+qBtyKM79qY=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "BuildingInfo Class Diagram",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000301=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000190="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 40,
+							"top": 40,
+							"width": 590,
+							"height": 459,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000302=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000004="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 1273,
+							"top": 40,
+							"width": 222,
+							"height": 251,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "AAAAAA_VIEW_000303=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_INTF_000116="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 1855,
+							"top": 110,
+							"width": 178,
+							"height": 106,
+							"autoResize": true,
+							"stereotypeDisplay": "label",
+							"showNamespace": true,
+							"suppressAttributes": true,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000304=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000032="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 780,
+							"top": 390,
+							"width": 296,
+							"height": 193,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000305=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000054="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 1240,
+							"top": 390,
+							"width": 289,
+							"height": 193,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000306=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000076="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 1690,
+							"top": 350,
+							"width": 508,
+							"height": 311,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000307=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000173="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 40,
+							"top": 770,
+							"width": 491,
+							"height": 176,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000308=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000143="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 700,
+							"top": 785,
+							"width": 516,
+							"height": 131,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLEnumerationView",
+							"_id": "AAAAAA_VIEW_000309=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_ENUM_000144="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 1320,
+							"top": 755,
+							"width": 318,
+							"height": 197,
+							"autoResize": true,
+							"stereotypeDisplay": "label",
+							"showNamespace": true,
+							"suppressLiterals": false,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAA_VIEW_000310=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_CLS_000126="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"fillColor": "#ffffff",
+							"left": 1832,
+							"top": 785,
+							"width": 224,
+							"height": 161,
+							"autoResize": true,
+							"showNamespace": true,
+							"suppressAttributes": false,
+							"suppressOperations": false
+						},
+						{
+							"_type": "UMLGeneralizationView",
+							"_id": "AAAAAA_EDGE_000311=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000302="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000304="
+							},
+							"lineStyle": 0,
+							"points": "928:390;928:325;1335:325;1335:291",
+							"model": {
+								"$ref": "AAAAAA_GEN_000275="
+							}
+						},
+						{
+							"_type": "UMLGeneralizationView",
+							"_id": "AAAAAA_EDGE_000312=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000302="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000305="
+							},
+							"lineStyle": 0,
+							"points": "1384:390;1384:291",
+							"model": {
+								"$ref": "AAAAAA_GEN_000276="
+							}
+						},
+						{
+							"_type": "UMLGeneralizationView",
+							"_id": "AAAAAA_EDGE_000313=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000302="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000306="
+							},
+							"lineStyle": 0,
+							"points": "1944:350;1944:325;1435:325;1435:291",
+							"model": {
+								"$ref": "AAAAAA_GEN_000277="
+							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "AAAAAA_EDGE_000314=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_ASSOC_000279="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000305="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000304="
+							},
+							"lineStyle": 0,
+							"points": "1076:486;1240:486",
+							"showVisibility": true,
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000315=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000314="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000314="
+									},
+									"edgePosition": 2,
+									"alpha": -0.7,
+									"distance": 26,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000316=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000314="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000314="
+									},
+									"edgePosition": 0,
+									"alpha": 0.42,
+									"distance": 44,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000317=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000314="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000314="
+									},
+									"edgePosition": 0,
+									"alpha": -0.55,
+									"distance": 26,
+									"font": "Arial;13;0"
+								}
+							],
+							"tailMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000315="
+							},
+							"headRoleNameLabel": {
+								"$ref": "AAAAAA_LBL_000316="
+							},
+							"headMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000317="
+							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "AAAAAA_EDGE_000318=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_ASSOC_000282="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000306="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000305="
+							},
+							"lineStyle": 0,
+							"points": "1529:486;1690:486",
+							"showVisibility": true,
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000319=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000318="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000318="
+									},
+									"edgePosition": 2,
+									"alpha": -0.7,
+									"distance": 26,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000320=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000318="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000318="
+									},
+									"edgePosition": 0,
+									"alpha": 0.42,
+									"distance": 46,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000321=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000318="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000318="
+									},
+									"edgePosition": 0,
+									"alpha": -0.55,
+									"distance": 26,
+									"font": "Arial;13;0"
+								}
+							],
+							"tailMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000319="
+							},
+							"headRoleNameLabel": {
+								"$ref": "AAAAAA_LBL_000320="
+							},
+							"headMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000321="
+							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "AAAAAA_EDGE_000322=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_ASSOC_000285="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000307="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000307="
+							},
+							"lineStyle": 0,
+							"points": "180:946;180:1015;390:1015;390:946",
+							"showVisibility": true,
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000323=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000322="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000322="
+									},
+									"edgePosition": 2,
+									"alpha": 0.85,
+									"distance": 28,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000324=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000322="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000322="
+									},
+									"edgePosition": 0,
+									"alpha": -1.02,
+									"distance": 48,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000325=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000322="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000322="
+									},
+									"edgePosition": 0,
+									"alpha": 0.85,
+									"distance": 28,
+									"font": "Arial;13;0"
+								}
+							],
+							"tailMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000323="
+							},
+							"headRoleNameLabel": {
+								"$ref": "AAAAAA_LBL_000324="
+							},
+							"headMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000325="
+							}
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "AAAAAA_EDGE_000326=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000303="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000302="
+							},
+							"lineStyle": 0,
+							"points": "1495:163;1855:163",
+							"model": {
+								"$ref": "AAAAAA_DEP_000297="
+							}
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "AAAAAA_EDGE_000327=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000303="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000310="
+							},
+							"lineStyle": 0,
+							"points": "2056:865;2265:865;2265:163;2033:163",
+							"model": {
+								"$ref": "AAAAAA_REAL_000278="
+							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "AAAAAA_EDGE_000328=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_ASSOC_000288="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000306="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000310="
+							},
+							"lineStyle": 0,
+							"points": "1944:785;1944:661",
+							"showVisibility": true,
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000329=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000328="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000328="
+									},
+									"edgePosition": 0,
+									"alpha": -1.18,
+									"distance": 66,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000330=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000328="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000328="
+									},
+									"edgePosition": 0,
+									"alpha": 0.72,
+									"distance": 28,
+									"font": "Arial;13;0"
+								}
+							],
+							"headRoleNameLabel": {
+								"$ref": "AAAAAA_LBL_000329="
+							},
+							"headMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000330="
+							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "AAAAAA_EDGE_000331=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_ASSOC_000294="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000304="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000301="
+							},
+							"lineStyle": 0,
+							"points": "630:450;780:450",
+							"showVisibility": true,
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000332=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000331="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000331="
+									},
+									"edgePosition": 0,
+									"alpha": 0.36,
+									"distance": 52,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000333=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000331="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000331="
+									},
+									"edgePosition": 0,
+									"alpha": -0.55,
+									"distance": 26,
+									"font": "Arial;13;0"
+								}
+							],
+							"headRoleNameLabel": {
+								"$ref": "AAAAAA_LBL_000332="
+							},
+							"headMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000333="
+							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "AAAAAA_EDGE_000334=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAA_ASSOC_000291="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000308="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000301="
+							},
+							"lineStyle": 0,
+							"points": "580:499;580:818;700:818",
+							"showVisibility": true,
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000335=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000334="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000334="
+									},
+									"edgePosition": 0,
+									"alpha": 0.3,
+									"distance": 56,
+									"font": "Arial;13;0"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAA_LBL_000336=",
+									"_parent": {
+										"$ref": "AAAAAA_EDGE_000334="
+									},
+									"hostEdge": {
+										"$ref": "AAAAAA_EDGE_000334="
+									},
+									"edgePosition": 0,
+									"alpha": -0.6,
+									"distance": 24,
+									"font": "Arial;13;0"
+								}
+							],
+							"headRoleNameLabel": {
+								"$ref": "AAAAAA_LBL_000335="
+							},
+							"headMultiplicityLabel": {
+								"$ref": "AAAAAA_LBL_000336="
+							}
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "AAAAAA_EDGE_000337=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000307="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000308="
+							},
+							"lineStyle": 0,
+							"points": "700:882;531:882",
+							"model": {
+								"$ref": "AAAAAA_DEP_000298="
+							}
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "AAAAAA_EDGE_000338=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000304="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000308="
+							},
+							"lineStyle": 0,
+							"points": "928:785;928:583",
+							"model": {
+								"$ref": "AAAAAA_DEP_000299="
+							}
+						},
+						{
+							"_type": "UMLContainmentView",
+							"_id": "AAAAAA_EDGE_000339=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000308="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000309="
+							},
+							"lineStyle": 0,
+							"points": "1320:850;1216:850"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "AAAAAA_EDGE_000340=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"lineColor": "#000000",
+							"head": {
+								"$ref": "AAAAAA_VIEW_000310="
+							},
+							"tail": {
+								"$ref": "AAAAAA_VIEW_000308="
+							},
+							"lineStyle": 0,
+							"points": "958:916;958:1005;1944:1005;1944:946",
+							"model": {
+								"$ref": "AAAAAA_DEP_000300="
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLPackage",
+					"_id": "AAAAAA_PKG_000001=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "pl.put.poznan.buildinginfo",
+					"ownedElements": [
+						{
+							"_type": "UMLPackage",
+							"_id": "AAAAAA_PKG_000002=",
+							"_parent": {
+								"$ref": "AAAAAA_PKG_000001="
+							},
+							"name": "logic",
+							"ownedElements": [
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000004=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "Location",
+									"isAbstract": true,
+									"ownedElements": [
+										{
+											"_type": "UMLDependency",
+											"_id": "AAAAAA_DEP_000297=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"target": {
+												"$ref": "AAAAAA_INTF_000116="
+											},
+											"stereotype": "use"
+										}
+									],
+									"attributes": [
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000005=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "id",
+											"visibility": "private",
+											"type": "int"
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000006=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "name",
+											"visibility": "private",
+											"type": "String"
+										}
+									],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000007=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "Location",
+											"visibility": "public",
+											"parameters": []
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000008=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "Location",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000009=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000008="
+													},
+													"name": "id",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000010=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000008="
+													},
+													"name": "name",
+													"type": "String",
+													"direction": "in"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000011=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "getArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000012=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000011="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											],
+											"isAbstract": true
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000013=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "getCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000014=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000013="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											],
+											"isAbstract": true
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000015=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "getLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000016=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000015="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											],
+											"isAbstract": true
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000017=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "getHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000018=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000017="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											],
+											"isAbstract": true
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000019=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "accept",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000020=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000019="
+													},
+													"name": "visitor",
+													"type": "LocationVisitor",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000021=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000019="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											],
+											"isAbstract": true
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000022=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "getId",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000023=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000022="
+													},
+													"name": "",
+													"type": "int",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000024=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "setId",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000025=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000024="
+													},
+													"name": "id",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000026=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000024="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000027=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "getName",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000028=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000027="
+													},
+													"name": "",
+													"type": "String",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000029=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000004="
+											},
+											"name": "setName",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000030=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000029="
+													},
+													"name": "name",
+													"type": "String",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000031=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000029="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								},
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000032=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "Building",
+									"ownedElements": [
+										{
+											"_type": "UMLGeneralization",
+											"_id": "AAAAAA_GEN_000275=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"target": {
+												"$ref": "AAAAAA_CLS_000004="
+											}
+										},
+										{
+											"_type": "UMLAssociation",
+											"_id": "AAAAAA_ASSOC_000279=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "",
+											"end1": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END1_000280=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000279="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000032="
+												},
+												"name": "",
+												"visibility": "private",
+												"aggregation": "composite",
+												"multiplicity": "1",
+												"navigable": "unspecified"
+											},
+											"end2": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END2_000281=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000279="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000054="
+												},
+												"name": "floors",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "0..*",
+												"navigable": "navigable"
+											}
+										}
+									],
+									"attributes": [],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000033=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "Building",
+											"visibility": "public",
+											"parameters": []
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000034=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "Building",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000035=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000034="
+													},
+													"name": "id",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000036=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000034="
+													},
+													"name": "name",
+													"type": "String",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000037=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000034="
+													},
+													"name": "floors",
+													"type": "List<Floor>",
+													"direction": "in"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000038=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "getArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000039=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000038="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000040=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "getCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000041=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000040="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000042=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "getLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000043=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000042="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000044=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "getHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000045=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000044="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000046=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "accept",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000047=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000046="
+													},
+													"name": "visitor",
+													"type": "LocationVisitor",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000048=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000046="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000049=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "getFloors",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000050=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000049="
+													},
+													"name": "",
+													"type": "List<Floor>",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000051=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"name": "setFloors",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000052=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000051="
+													},
+													"name": "floors",
+													"type": "List<Floor>",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000053=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000051="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								},
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000054=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "Floor",
+									"ownedElements": [
+										{
+											"_type": "UMLGeneralization",
+											"_id": "AAAAAA_GEN_000276=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"target": {
+												"$ref": "AAAAAA_CLS_000004="
+											}
+										},
+										{
+											"_type": "UMLAssociation",
+											"_id": "AAAAAA_ASSOC_000282=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "",
+											"end1": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END1_000283=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000282="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000054="
+												},
+												"name": "",
+												"visibility": "private",
+												"aggregation": "composite",
+												"multiplicity": "1",
+												"navigable": "unspecified"
+											},
+											"end2": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END2_000284=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000282="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000076="
+												},
+												"name": "rooms",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "0..*",
+												"navigable": "navigable"
+											}
+										}
+									],
+									"attributes": [],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000055=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "Floor",
+											"visibility": "public",
+											"parameters": []
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000056=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "Floor",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000057=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000056="
+													},
+													"name": "id",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000058=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000056="
+													},
+													"name": "name",
+													"type": "String",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000059=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000056="
+													},
+													"name": "rooms",
+													"type": "List<Room>",
+													"direction": "in"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000060=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "getArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000061=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000060="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000062=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "getCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000063=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000062="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000064=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "getLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000065=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000064="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000066=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "getHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000067=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000066="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000068=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "accept",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000069=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000068="
+													},
+													"name": "visitor",
+													"type": "LocationVisitor",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000070=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000068="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000071=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "getRooms",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000072=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000071="
+													},
+													"name": "",
+													"type": "List<Room>",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000073=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000054="
+											},
+											"name": "setRooms",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000074=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000073="
+													},
+													"name": "rooms",
+													"type": "List<Room>",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000075=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000073="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								},
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000076=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "Room",
+									"ownedElements": [
+										{
+											"_type": "UMLGeneralization",
+											"_id": "AAAAAA_GEN_000277=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"target": {
+												"$ref": "AAAAAA_CLS_000004="
+											}
+										}
+									],
+									"attributes": [
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000077=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "area",
+											"visibility": "private",
+											"type": "double"
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000078=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "cube",
+											"visibility": "private",
+											"type": "double"
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000079=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "heating",
+											"visibility": "private",
+											"type": "double"
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000080=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "light",
+											"visibility": "private",
+											"type": "double"
+										}
+									],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000081=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "Room",
+											"visibility": "public",
+											"parameters": []
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000082=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "Room",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000083=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000082="
+													},
+													"name": "id",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000084=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000082="
+													},
+													"name": "name",
+													"type": "String",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000085=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000082="
+													},
+													"name": "area",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000086=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000082="
+													},
+													"name": "cube",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000087=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000082="
+													},
+													"name": "heating",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000088=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000082="
+													},
+													"name": "light",
+													"type": "double",
+													"direction": "in"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000089=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "getArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000090=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000089="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000091=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "getCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000092=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000091="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000093=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "getLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000094=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000093="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000095=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "getHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000096=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000095="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000097=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "accept",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000098=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000097="
+													},
+													"name": "visitor",
+													"type": "LocationVisitor",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000099=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000097="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000100=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "setArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000101=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000100="
+													},
+													"name": "area",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000102=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000100="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000103=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "setCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000104=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000103="
+													},
+													"name": "cube",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000105=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000103="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000106=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "getHeating",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000107=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000106="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000108=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "setHeating",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000109=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000108="
+													},
+													"name": "heating",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000110=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000108="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000111=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "getLight",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000112=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000111="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000113=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000076="
+											},
+											"name": "setLight",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000114=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000113="
+													},
+													"name": "light",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000115=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000113="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								},
+								{
+									"_type": "UMLInterface",
+									"_id": "AAAAAA_INTF_000116=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "LocationVisitor",
+									"ownedElements": [],
+									"attributes": [],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000117=",
+											"_parent": {
+												"$ref": "AAAAAA_INTF_000116="
+											},
+											"name": "visit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000118=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000117="
+													},
+													"name": "building",
+													"type": "Building",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000119=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000117="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000120=",
+											"_parent": {
+												"$ref": "AAAAAA_INTF_000116="
+											},
+											"name": "visit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000121=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000120="
+													},
+													"name": "floor",
+													"type": "Floor",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000122=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000120="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000123=",
+											"_parent": {
+												"$ref": "AAAAAA_INTF_000116="
+											},
+											"name": "visit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000124=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000123="
+													},
+													"name": "room",
+													"type": "Room",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000125=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000123="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								},
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000126=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "HeatingLimitVisitor",
+									"ownedElements": [
+										{
+											"_type": "UMLInterfaceRealization",
+											"_id": "AAAAAA_REAL_000278=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"target": {
+												"$ref": "AAAAAA_INTF_000116="
+											}
+										},
+										{
+											"_type": "UMLAssociation",
+											"_id": "AAAAAA_ASSOC_000288=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "",
+											"end1": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END1_000289=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000288="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000126="
+												},
+												"name": "",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "",
+												"navigable": "unspecified"
+											},
+											"end2": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END2_000290=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000288="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000076="
+												},
+												"name": "exceedingRooms",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "0..*",
+												"navigable": "navigable"
+											}
+										}
+									],
+									"attributes": [
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000127=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "limit",
+											"visibility": "private",
+											"type": "double",
+											"isReadOnly": true
+										}
+									],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000128=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "HeatingLimitVisitor",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000129=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000128="
+													},
+													"name": "limit",
+													"type": "double",
+													"direction": "in"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000130=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "visit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000131=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000130="
+													},
+													"name": "building",
+													"type": "Building",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000132=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000130="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000133=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "visit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000134=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000133="
+													},
+													"name": "floor",
+													"type": "Floor",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000135=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000133="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000136=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "visit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000137=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000136="
+													},
+													"name": "room",
+													"type": "Room",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000138=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000136="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000139=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "getLimit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000140=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000139="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000141=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"name": "getExceedingRooms",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000142=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000141="
+													},
+													"name": "",
+													"type": "List<Room>",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								},
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000143=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "BuildingInfo",
+									"stereotype": "Service",
+									"ownedElements": [
+										{
+											"_type": "UMLEnumeration",
+											"_id": "AAAAAA_ENUM_000144=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"name": "Metric",
+											"ownedElements": [],
+											"literals": [
+												{
+													"_type": "UMLEnumerationLiteral",
+													"_id": "AAAAAA_LIT_000145=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "AREA"
+												},
+												{
+													"_type": "UMLEnumerationLiteral",
+													"_id": "AAAAAA_LIT_000146=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "CUBE"
+												},
+												{
+													"_type": "UMLEnumerationLiteral",
+													"_id": "AAAAAA_LIT_000147=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "LIGHT_PER_AREA"
+												},
+												{
+													"_type": "UMLEnumerationLiteral",
+													"_id": "AAAAAA_LIT_000148=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "HEATING_PER_CUBE"
+												}
+											],
+											"attributes": [
+												{
+													"_type": "UMLAttribute",
+													"_id": "AAAAAA_ATTR_000149=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "path",
+													"visibility": "private",
+													"type": "String",
+													"isReadOnly": true
+												},
+												{
+													"_type": "UMLAttribute",
+													"_id": "AAAAAA_ATTR_000150=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "calculation",
+													"visibility": "private",
+													"type": "ToDoubleFunction<Location>",
+													"isReadOnly": true
+												}
+											],
+											"operations": [
+												{
+													"_type": "UMLOperation",
+													"_id": "AAAAAA_OP_000151=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "valueOf",
+													"visibility": "public",
+													"parameters": [
+														{
+															"_type": "UMLParameter",
+															"_id": "AAAAAA_PRM_000152=",
+															"_parent": {
+																"$ref": "AAAAAA_OP_000151="
+															},
+															"name": "location",
+															"type": "Location",
+															"direction": "in"
+														},
+														{
+															"_type": "UMLParameter",
+															"_id": "AAAAAA_RET_000153=",
+															"_parent": {
+																"$ref": "AAAAAA_OP_000151="
+															},
+															"name": "",
+															"type": "double",
+															"direction": "return"
+														}
+													]
+												},
+												{
+													"_type": "UMLOperation",
+													"_id": "AAAAAA_OP_000154=",
+													"_parent": {
+														"$ref": "AAAAAA_ENUM_000144="
+													},
+													"name": "fromPath",
+													"visibility": "public",
+													"parameters": [
+														{
+															"_type": "UMLParameter",
+															"_id": "AAAAAA_PRM_000155=",
+															"_parent": {
+																"$ref": "AAAAAA_OP_000154="
+															},
+															"name": "path",
+															"type": "String",
+															"direction": "in"
+														},
+														{
+															"_type": "UMLParameter",
+															"_id": "AAAAAA_RET_000156=",
+															"_parent": {
+																"$ref": "AAAAAA_OP_000154="
+															},
+															"name": "",
+															"type": "Optional<Metric>",
+															"direction": "return"
+														}
+													],
+													"isStatic": true
+												}
+											]
+										},
+										{
+											"_type": "UMLDependency",
+											"_id": "AAAAAA_DEP_000298=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"target": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"stereotype": "create"
+										},
+										{
+											"_type": "UMLDependency",
+											"_id": "AAAAAA_DEP_000299=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"target": {
+												"$ref": "AAAAAA_CLS_000032="
+											},
+											"stereotype": "use"
+										},
+										{
+											"_type": "UMLDependency",
+											"_id": "AAAAAA_DEP_000300=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"source": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"target": {
+												"$ref": "AAAAAA_CLS_000126="
+											},
+											"stereotype": "create"
+										}
+									],
+									"attributes": [],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000157=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"name": "calculate",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000158=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000157="
+													},
+													"name": "buildings",
+													"type": "List<Building>",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000159=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000157="
+													},
+													"name": "metric",
+													"type": "Metric",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000160=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000157="
+													},
+													"name": "",
+													"type": "List<LocationResult>",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000161=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"name": "findRoomsExceedingHeatingLimit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000162=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000161="
+													},
+													"name": "buildings",
+													"type": "List<Building>",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000163=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000161="
+													},
+													"name": "limit",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000164=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000161="
+													},
+													"name": "",
+													"type": "List<Room>",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000165=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"name": "toResult",
+											"visibility": "private",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000166=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000165="
+													},
+													"name": "building",
+													"type": "Building",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000167=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000165="
+													},
+													"name": "metric",
+													"type": "Metric",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000168=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000165="
+													},
+													"name": "",
+													"type": "LocationResult",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000169=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000143="
+											},
+											"name": "toResult",
+											"visibility": "private",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000170=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000169="
+													},
+													"name": "floor",
+													"type": "Floor",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000171=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000169="
+													},
+													"name": "metric",
+													"type": "Metric",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000172=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000169="
+													},
+													"name": "",
+													"type": "LocationResult",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								},
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000173=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000002="
+									},
+									"name": "LocationResult",
+									"ownedElements": [
+										{
+											"_type": "UMLAssociation",
+											"_id": "AAAAAA_ASSOC_000285=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "",
+											"end1": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END1_000286=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000285="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000173="
+												},
+												"name": "",
+												"visibility": "private",
+												"aggregation": "composite",
+												"multiplicity": "0..1",
+												"navigable": "unspecified"
+											},
+											"end2": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END2_000287=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000285="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000173="
+												},
+												"name": "children",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "0..*",
+												"navigable": "navigable"
+											}
+										}
+									],
+									"attributes": [
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000174=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "id",
+											"visibility": "private",
+											"type": "int",
+											"isReadOnly": true
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000175=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "name",
+											"visibility": "private",
+											"type": "String",
+											"isReadOnly": true
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000176=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "value",
+											"visibility": "private",
+											"type": "double",
+											"isReadOnly": true
+										}
+									],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000177=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "LocationResult",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000178=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000177="
+													},
+													"name": "id",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000179=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000177="
+													},
+													"name": "name",
+													"type": "String",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000180=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000177="
+													},
+													"name": "value",
+													"type": "double",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000181=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000177="
+													},
+													"name": "children",
+													"type": "List<LocationResult>",
+													"direction": "in"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000182=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "getId",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000183=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000182="
+													},
+													"name": "",
+													"type": "int",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000184=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "getName",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000185=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000184="
+													},
+													"name": "",
+													"type": "String",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000186=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "getValue",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000187=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000186="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000188=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000173="
+											},
+											"name": "getChildren",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000189=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000188="
+													},
+													"name": "",
+													"type": "List<LocationResult>",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"_type": "UMLPackage",
+							"_id": "AAAAAA_PKG_000003=",
+							"_parent": {
+								"$ref": "AAAAAA_PKG_000001="
+							},
+							"name": "rest",
+							"ownedElements": [
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAA_CLS_000190=",
+									"_parent": {
+										"$ref": "AAAAAA_PKG_000003="
+									},
+									"name": "BuildingInfoController",
+									"stereotype": "RestController",
+									"ownedElements": [
+										{
+											"_type": "UMLAssociation",
+											"_id": "AAAAAA_ASSOC_000291=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "",
+											"end1": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END1_000292=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000291="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000190="
+												},
+												"name": "",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "",
+												"navigable": "unspecified"
+											},
+											"end2": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END2_000293=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000291="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000143="
+												},
+												"name": "buildingInfo",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "1",
+												"navigable": "navigable"
+											}
+										},
+										{
+											"_type": "UMLAssociation",
+											"_id": "AAAAAA_ASSOC_000294=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "",
+											"end1": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END1_000295=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000294="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000190="
+												},
+												"name": "",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "",
+												"navigable": "unspecified"
+											},
+											"end2": {
+												"_type": "UMLAssociationEnd",
+												"_id": "AAAAAA_END2_000296=",
+												"_parent": {
+													"$ref": "AAAAAA_ASSOC_000294="
+												},
+												"reference": {
+													"$ref": "AAAAAA_CLS_000032="
+												},
+												"name": "buildings",
+												"visibility": "private",
+												"aggregation": "none",
+												"multiplicity": "0..*",
+												"navigable": "navigable"
+											}
+										}
+									],
+									"attributes": [
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAA_ATTR_000191=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "objectMapper",
+											"visibility": "private",
+											"type": "ObjectMapper",
+											"isReadOnly": true
+										}
+									],
+									"operations": [
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000192=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "BuildingInfoController",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000193=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000192="
+													},
+													"name": "objectMapper",
+													"type": "ObjectMapper",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000194=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000192="
+													},
+													"name": "buildingInfo",
+													"type": "BuildingInfo",
+													"direction": "in"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000195=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "loadBuildingData",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000196=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000195="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000197=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "calculate",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000198=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000197="
+													},
+													"name": "operation",
+													"type": "String",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000199=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000197="
+													},
+													"name": "input",
+													"type": "List<Building>",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000200=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000197="
+													},
+													"name": "",
+													"type": "List<LocationResult>",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000201=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "findRoomsExceedingHeatingLimit",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000202=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000201="
+													},
+													"name": "request",
+													"type": "HeatingLimitRequest",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000203=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000201="
+													},
+													"name": "",
+													"type": "List<ExceedingRoomResponse>",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000204=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000205=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000204="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000206=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000204="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000207=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000208=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000207="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000209=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000207="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000210=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000211=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000210="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000212=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000210="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000213=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000214=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000213="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000215=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000213="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000216=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getSingleRoomArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000217=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000216="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000218=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000216="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000219=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getFloorArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000220=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000219="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000221=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000219="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000222=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getFloorCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000223=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000222="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000224=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000222="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000225=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getFloorHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000226=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000225="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000227=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000225="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000228=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getFloorLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000229=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000228="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000230=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000228="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000231=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getSingleFloorArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000232=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000231="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000233=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000231="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000234=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getBuildingArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000235=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000234="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000236=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000234="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000237=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getBuildingCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000238=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000237="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000239=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000237="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000240=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getBuildingHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000241=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000240="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000242=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000240="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000243=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getBuildingLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000244=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000243="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000245=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000243="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000246=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getSingleBuildingArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000247=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000246="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000248=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000246="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000249=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000250=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000249="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000251=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000249="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000252=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000249="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000253=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000249="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000254=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000255=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000254="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000256=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000254="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000257=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000254="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000258=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000254="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000259=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomHeatingPerCube",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000260=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000259="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000261=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000259="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000262=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000259="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000263=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000259="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000264=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "getRoomLightPerArea",
+											"visibility": "public",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000265=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000264="
+													},
+													"name": "buildingId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000266=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000264="
+													},
+													"name": "floorId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000267=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000264="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000268=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000264="
+													},
+													"name": "",
+													"type": "double",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000269=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "validateBuildings",
+											"visibility": "private",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000270=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000269="
+													},
+													"name": "input",
+													"type": "List<Building>",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000271=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000269="
+													},
+													"name": "",
+													"type": "void",
+													"direction": "return"
+												}
+											]
+										},
+										{
+											"_type": "UMLOperation",
+											"_id": "AAAAAA_OP_000272=",
+											"_parent": {
+												"$ref": "AAAAAA_CLS_000190="
+											},
+											"name": "findRoom",
+											"visibility": "private",
+											"parameters": [
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_PRM_000273=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000272="
+													},
+													"name": "roomId",
+													"type": "int",
+													"direction": "in"
+												},
+												{
+													"_type": "UMLParameter",
+													"_id": "AAAAAA_RET_000274=",
+													"_parent": {
+														"$ref": "AAAAAA_OP_000272="
+													},
+													"name": "",
+													"type": "Room",
+													"direction": "return"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
